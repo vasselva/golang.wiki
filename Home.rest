@@ -1,0 +1,3 @@
+Welcome to the golang wiki!
+
+I am testing the golang wiki
